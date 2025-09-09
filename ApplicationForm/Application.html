@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZSGS</title>
+    <link rel="icon" href="zohoscl.png">
+    <link rel="stylesheet" href="Application.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="Application.js"></script>
+ </head>
+<body>
+    <div class="wrapper">
+      <h1><i class="fa-solid fa-graduation-cap"></i> College Admission Form</h1>
+      <form id="myForm" method="post">
+      <label for="FullName"><i class="fa-solid fa-user"></i> Full Name:</label>
+      <input  id="FullName" type="text" required>
+      <p id="Error" style="color:red; text-align: center;"></p>
+
+      <label for="email"><i class="fa-solid fa-envelope"></i> Email:</label>
+      <input type="email" id="email" required>
+      <p id="emailvalid" style="color:red; text-align: center;"></p>
+
+      <label for="tel"><i class="fa-solid fa-phone"></i> Phone:</label> 
+      <input type="tel" id="tel" required>
+      <p id="nameError" style="color:red; text-align: center;"></p>
+
+
+      <label for="date"><i class="fa-solid fa-calendar"></i> Date of Birth:</label>
+      <input type="date" id="date"required>
+           <p id="nameError" style="color:red; text-align: center;"></p>
+
+      <label for="gender"><i class="fa-solid fa-venus-mars"></i> Gender:</label>
+      <div class="gender-options">
+        <input  type="radio" name="gender" required> Male
+        <input type="radio" name="gender"> Female
+        <input id="gender" type="radio" name="gender"> Other
+      </div>
+
+      <label for="add"><i class="fa-solid fa-home"></i> Address:</label>
+      <textarea  class="address" rows="3" required id="add"></textarea>
+
+      
+      <label for="dep"><i class="fa-solid fa-book"></i> Course Type:</label>
+      <select  class="optionfield" required>
+        <option  value="">-- Select Course Type --</option>
+        <option id="dep">Undergraduate (UG)</option>
+        <option>Postgraduate (PG)</option>
+      </select>
+
+      <label for="course"><i class="fa-solid fa-building-columns"></i> Department:</label>
+      <select  class="optionfield" required>
+        <option value="">-- Select Department --</option>
+        <option  id="course">Computer Science</option>
+        <option>Electronics</option>
+        <option>Mechanical</option>
+        <option>Civil</option>
+        <option>Commerce</option>
+        <option>Management</option>
+      </select>
+      <div class="btn-container">
+        <button id="sub" class="btn" type="submit" onclick="completed()">
+          <i class="fa-solid fa-paper-plane"></i> Submit
+        </button>
+        <button id="res" class="btn" type="reset" onclick="resetField()">
+          <i class="fa-solid fa-rotate-right"></i> Reset
+        </button>
+      </div>
+    </form>
+    </div>
+
+  <div id="result" style="margin-top:20px; padding:10px; border:1px solid #ccc; display:none;">
+  <h2>Submitted Details</h2>
+  <p id="showName"></p>
+  <p id="showEmail"></p>
+  <p id="showPhone"></p>
+  <p id="showDob"></p>
+  <p id="showGender"></p>
+  <p id="showAddress"></p>
+  <p id="showCourseType"></p>
+  <p id="showDepartment"></p>
+</div>
+
+</body>
+</html>
+
